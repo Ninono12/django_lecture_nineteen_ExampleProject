@@ -32,7 +32,7 @@ class BlogPost(models.Model):
         to='blog.Author', verbose_name='ავტორები', related_name='blog_posts'
     )
     title = models.CharField(verbose_name="სათაური", max_length=255)
-    text = models.TextField(verbose_name="ტექსი")
+    text = models.TextField(verbose_name="ტექსტი")
     active = models.BooleanField(default=True, verbose_name='აქტიურია')
     create_date = models.DateTimeField(verbose_name="შექმნის თარიღი", auto_now_add=True, null=True)
     update_date = models.DateTimeField(verbose_name="განახლების თარიღი", auto_now=True, null=True)
