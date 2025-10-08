@@ -17,9 +17,9 @@ class BlogPostLimitOffsetPagination(LimitOffsetPagination):
     max_limit = 100
 
 
-# class BlogPostCursorPagination(CursorPagination):
-#     page_size = 2
-#     ordering = '-create_date'
+class BlogPostCursorPagination(CursorPagination):
+    page_size = 2
+    ordering = '-create_date'
 
 
 class BlogPostCursorPagination(CursorPagination):
